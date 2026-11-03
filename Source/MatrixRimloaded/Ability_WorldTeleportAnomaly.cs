@@ -61,17 +61,6 @@ public class Ability_WorldTeleportAnomaly : Ability
                                                                       !PawnsToSkip().Contains(p));
     }
 
-    private bool shouldEnterMap(GlobalTargetInfo target)
-    {
-        if (target.WorldObject is Caravan caravan && caravan.Faction == pawn.Faction)
-        {
-            return false;
-        }
-
-        return target.WorldObject is MapParent { HasMap: true } mapParent &&
-               (AlliedPawnOnMap(mapParent.Map) != null || mapParent.Map == pawn.Map);
-    }
-
     public override bool CanHitTargetTile(GlobalTargetInfo target)
     {
         var distanceBetweenTargets = Find.WorldGrid.TraversalDistanceBetween(

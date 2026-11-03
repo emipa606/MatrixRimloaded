@@ -79,4 +79,4 @@ And of course, Rimworld is owned by Tynan Sylvester.
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/MatrixRimloaded?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2889861094) | tags:  psycast,  abilities
+[![Image](https://img.shields.io/github/v/release/emipa606/MatrixRimloaded?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2889861094) | abilities, psycast

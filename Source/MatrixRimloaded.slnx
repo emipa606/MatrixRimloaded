@@ -6,4 +6,22 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="MatrixRimloaded/MatrixRimloaded.csproj" />
+  <Folder Name="/XML/1.7/Defs/AbilityDefs/">
+    <File Path="../1.7/Defs/AbilityDefs/AnomalyAbilities.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PsycasterPathDefs/">
+    <File Path="../1.7/Defs/PsycasterPathDefs/AnomalyPath.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/Misc.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/AnomalySounds.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/HediffDefs/">
+    <File Path="../1.7/Defs/HediffDefs/AnomalyHediffs.xml" />
+  </Folder>
 </Solution>
